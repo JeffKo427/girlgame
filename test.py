@@ -14,7 +14,9 @@ class World:
         map
 
     def tick():
-        
+        for girl in self.girls:
+            girl.move()
+        self.redraw()
 
 while True:
     
